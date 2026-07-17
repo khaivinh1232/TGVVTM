@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>CON CHO CAO BANG BO PC</title>
+    <link rel="stylesheet" href="kylian.css" />
+  </head>
+  <body>
+    <h1>CAO BANG MANH DAT TRU TINH</h1>
+    <h2>SHISHa BINH NAY CHS DI THK TAY</h2>
+    <h3>TU ONG XIN DOI KHO GA MUN CUA</h3>
+    <p>Độ Mixi tên thật là Phùng Thanh Độ,
+    sinh ngày 12 tháng 9 năm 1989 tại thành phố Cao Bằng,
+    tỉnh Cao Bằng. Là người dân tộc Tày.[4]
+    [5] Anh là con thứ hai trong gia đình có 2 anh em,
+    bố mẹ anh đều làm nhà nước. Từ nhỏ anh đã có đam mê với máy tính.
+    Theo như chia sẻ anh đã tìm tòi và học hỏi photoshop từ năm lớp 8,
+    lớp 9. Anh theo học tại trường Cao đẳng Bách Khoa 
+    (sau đó liên thông lên Học viện Quản lý giáo dục) ở Hà Nội,
+    nhưng sau đó anh lại làm về mảng du lịch.[6]</p>
+     
+  </body>
+</html>
